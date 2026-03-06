@@ -1,0 +1,9 @@
+# Loglar va foydalanuvchi fayllari
+/logs/
+/payments/
+/data/
+/broadcasts/
+
+# Kesh va boshqa keraksiz fayllar
+*.log
+.DS_Store
